@@ -2,7 +2,8 @@
 title: SpeechRate
 ---
 
-リアルタイム発話速度（モーラ/分）フィードバックアプリ。面接・原稿読み上げの練習用。
+リアルタイム発話速度（モーラ/分）フィードバックアプリ。
+面接・原稿読み上げの練習用。
 話している最中に速度メーターが見え、早口（赤）／適正（緑）／ゆっくり（青）を即座に表示する。
 
 > このページは静的なプロジェクト紹介です。SpeechRate は Streamlit（サーバープロセス）なので
@@ -12,10 +13,12 @@ title: SpeechRate
 ## 特徴
 
 - ハイブリッド検知：信号処理（音節核ピーク）の低遅延ライブ針＋音声認識（Vosk）の安定値とテキスト。
-- 単位は「モーラ」に統一。ASR出力を pykakasi でかな化して数え、信号処理側と直接比較できる。
+- 単位は「モーラ」に統一。
+  ASR出力を pykakasi でかな化して数え、信号処理側と直接比較できる。
 - ASRキャリブレーション：信号処理の系統的な過小/過大評価を ASR 比で自動補正。
 - 入力レベルメーター、グラフ平滑化、セッション要約（発話速度・調音速度・適正レンジ滞在率）。
-- 完全オフライン。Vosk 日本語モデルを初回のみ自動ダウンロード。
+- 完全オフライン。
+  Vosk 日本語モデルを初回のみ自動ダウンロード。
 
 ## 仕組み
 
@@ -29,13 +32,14 @@ title: SpeechRate
 ## 使い方
 
 ```sh
-git clone https://github.com/P4suta/SpeechRate.git
+git clone https://github.com/34dipity/SpeechRate.git
 cd SpeechRate
 uv sync
 uv run main.py
 ```
 
-ブラウザで開いたら「録音開始」。マイクが無い場合は「WAVファイルを解析」から 16bit PCM の WAV を読み込む。
+ブラウザで開いたら「録音開始」。
+マイクが無い場合は「WAVファイルを解析」から 16bit PCM の WAV を読み込む。
 
 ## 必要環境
 
@@ -45,5 +49,5 @@ uv run main.py
 
 ## リンク
 
-- [ソースコード（GitHub）](https://github.com/P4suta/SpeechRate)
-- [README](https://github.com/P4suta/SpeechRate#readme)
+- [ソースコード（GitHub）](https://github.com/34dipity/SpeechRate)
+- [README](https://github.com/34dipity/SpeechRate#readme)
